@@ -1,0 +1,24 @@
+{
+  "FileVersion": 3,
+  "Version": 1,
+  "VersionName": "0.1.0",
+  "FriendlyName": "Walker SDK Unreal",
+  "Description": "Unreal Engine SDK for connecting partner games to Walker wallet credits.",
+  "Category": "Online",
+  "CreatedBy": "Walker",
+  "CreatedByURL": "https://walker-xl5k.onrender.com",
+  "DocsURL": "",
+  "MarketplaceURL": "",
+  "SupportURL": "",
+  "CanContainContent": false,
+  "IsBetaVersion": true,
+  "Installed": false,
+  "Modules": [
+    {
+      "Name": "WalkerSdkUnreal",
+      "Type": "Runtime",
+      "LoadingPhase": "Default"
+    }
+  ]
+}
+
